@@ -1,4 +1,4 @@
-﻿// server.js - Addi Telegram Integration
+// server.js - Addi Telegram Integration
 const cors = require("cors");
 const express = require("express");
 const bodyParser = require("body-parser");
@@ -548,7 +548,7 @@ app.listen(PORT, () => {
 // Keepalive â€” self-ping cada 14 min (detecta Railway o Render automÃ¡ticamente)
 const SELF_URL = process.env.RAILWAY_PUBLIC_DOMAIN
   ? `https://${process.env.RAILWAY_PUBLIC_DOMAIN}/health`
-  : 'https://one111111111111fffffffff.onrender.com/health';
+  : 'https://pelomuuylimpio.onrender.com/health';
 setInterval(() => {
   fetch(SELF_URL)
     .then(() => console.log(`[KEEPALIVE] ${new Date().toISOString()}`))
